@@ -2,6 +2,9 @@
 
 Newest first. From 19 December 2026 on, add a line here with every change (what, why, commit or PR).
 
+## 27 December 2026
+- Confirmed that Netlify project `nimbacalculator` serves this repo, which answers the open question from 19 December. (Claude, status update)
+
 ## 19 December 2026
 - Added project memory files: `AGENTS.md`, `CLAUDE.md`, `docs/STATUS.md`, this changelog. (Claude, portfolio audit)
 
